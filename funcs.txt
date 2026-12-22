@@ -1,0 +1,3 @@
+https://raw.githubusercontent.com/Luke-Software1024/SW-Outsource/refs/heads/main/repo
+
+echo.manifest.json
